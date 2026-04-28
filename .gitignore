@@ -1,0 +1,30 @@
+# Scan results — never commit findings
+results/
+engagements/
+*.json
+*.html
+
+# Allow tool config (none currently, but reserved)
+!docker/**/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/dns-rt-*.log
